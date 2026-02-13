@@ -1,0 +1,5 @@
+{
+  "name": " Générateur de Bulletin ISI PDF 5",
+  "description": "Une application professionnelle pour générer un script Python expert utilisant ReportLab afin de créer des bulletins de notes académiques officiels au format PDF paysage.",
+  "requestFramePermissions": []
+}
